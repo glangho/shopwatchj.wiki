@@ -1,5 +1,3 @@
-# DiscordListener
-
 Below is an example configuration for the DiscordListener plugin.  Add it to your listeners array to use.
 
 **Example**
