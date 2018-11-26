@@ -15,7 +15,8 @@ Below is an example configuration for the DiscordListener plugin.  Add it to you
 				"ttsAlerts": false,
 				"customAlert": "@everyone Store has been updated!",
 				"alertFlags": "BACK_IN_STOCK,IN_STOCK",
-				"endpoint": "https://discordapp.com/api/webhooks/{webhook.id}/{webhook.token}"
+				"endpoint": "https://discordapp.com/api/webhooks/{webhook.id}/{webhook.token}",
+				"notifyErrors": false
 			}
 		}
 	]
@@ -34,4 +35,5 @@ parameters.maxSleep: Maximum sleep duration while waiting between Discord WebHoo
 * parameters.ttsAlerts: Boolean value.  If true text to speech will be enabled for the alert message.  This will not work for the mobile version of Discord.  **Optional**. _Default false_.
 * parameters.customAlert: Changes the default alert message when an alertFlag is triggered.  **Optional**. _Default "Store has been updated!"_.
 * parameters.alertFlags: Determines when an alert is included in the Discord message.  Alert message is sent at the end of a store update.  Valid values include OUT_OF_STOCK, BACK_IN_STOCK, IN_STOCK, REMOVED, STOCK_CHANGE and should be supplied in a comma delimited list.  **Optional**. _Default none_.
-parameters.endpoint: Endpoint for the Discord Webhook.  **Required**.
+* parameters.endpoint: Endpoint for the Discord Webhook.  **Required**.
+* parameters.notifyErrors: Send a notification Webhook that some connectivity related issue has occurred.  **Optional**. _Default false_.
